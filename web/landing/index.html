@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ميزان</title>
+<meta name="claude:search" content="صفحة هبوط لتطبيق ميزان لتوزيع المساعدات الإغاثية بعدالة: ترشيح المستفيدين حسب عدد الأفراد وقيمة ما استلموه، مصارف الزكاة بنسب محددة، مخزن، أوامر صوتية، تقارير وإكسل. صفحة تعريفية بشعار الميزان ولقطة هاتف للتطبيق.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffdf9,#0c1f24);--ink:light-dark(#14262b,#eef3ef);--mut:light-dark(#56645f,#a6b8b4);--soft:light-dark(#f4ead8,#13302f);--sky:#2a9d8f;--band:#12505e;--acc:#e76f51;--line:light-dark(#e6dccb,#24443f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.w{max-width:1180px;margin:auto;padding:0 20px}
+header{background:var(--band);color:#fff}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.brand{display:flex;gap:10px;align-items:center;font-weight:700;font-size:22px;text-decoration:none}
+.top nav{display:flex;gap:18px;font-size:15px}.top nav a{text-decoration:none;opacity:.92}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding:40px 0 70px}
+h1{font-size:clamp(36px,6vw,56px);line-height:1.08;margin:0 0 16px}
+.hero p{font-size:19px;max-width:34em;margin:0 0 26px;opacity:.95}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:14px;font-weight:700;text-decoration:none;font-size:17px}
+.btn.a{background:var(--acc);color:#fff}.btn.b{background:#f3dfb6;color:#12505e}
+.phone{justify-self:center;width:min(310px,100%);aspect-ratio:9/18.5;background:#0c1f24;border-radius:42px;padding:12px;box-shadow:0 30px 60px #0c1f2455}
+.scr{background:#f7f3ec;color:#10223a;border-radius:32px;height:100%;overflow:hidden;display:flex;flex-direction:column;font-size:12px}
+.sh{background:#12505e;color:#fff;padding:16px 14px 30px;font-weight:700;font-size:16px}
+.sh i{display:block;background:#fff;color:#5a6b80;border-radius:10px;padding:8px 10px;margin-top:10px;font-style:normal;font-weight:400;font-size:11px}
+.sk{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:-18px 10px 8px}
+.sk div{background:#fff;border-radius:10px;padding:8px;border:1px solid #dde6ee}.sk b{display:block;font-size:16px}.sk .o b{color:#e76f51}
+.sl{margin:0 10px;background:#fff;border-radius:12px;border:1px solid #dde6ee;padding:4px 10px;flex:1}
+.sl div{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #eef2f6}.sl div:last-child{border:0}
+.sl em{font-style:normal;color:#e76f51;font-weight:700}
+.sn{display:grid;grid-template-columns:repeat(5,1fr);text-align:center;padding:10px 0 14px;color:#8a9aac;font-size:10px}.sn .on{color:#12505e;font-weight:700}
+section{padding:72px 0}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0 0 12px}
+.lead{color:var(--mut);max-width:40em;margin:0 0 34px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.f{background:var(--soft);border-radius:18px;padding:22px}
+.f svg{width:34px;height:34px;color:var(--sky)}
+.f h3{margin:10px 0 6px;font-size:19px}.f p{margin:0;color:var(--mut);font-size:16px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.steps{display:grid;gap:12px}
+.st{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.st b{width:44px;height:44px;border-radius:50%;background:var(--sky);color:#fff;display:grid;place-items:center;font-size:18px}
+.st h3{margin:2px 0 2px;font-size:18px}.st p{margin:0;color:var(--mut);font-size:16px}
+.bars{background:var(--soft);border-radius:18px;padding:24px}
+.bar{display:grid;grid-template-columns:8.5em 1fr 3em;gap:10px;align-items:center;margin:12px 0;font-size:15px}
+.bar i{display:block;height:16px;border-radius:8px;background:var(--sky)}.bar i.o{background:var(--acc)}
+.bar em{font-style:normal;text-align:end;font-weight:700}
+.voice{background:var(--band);color:#fff}
+.vq{display:grid;gap:12px;max-width:640px}
+.vq div{background:#ffffff22;border-radius:16px;padding:14px 18px;display:flex;gap:12px;align-items:center;font-size:18px}
+.vq svg{width:24px;height:24px;flex:none}
+.vq small{display:block;opacity:.85;font-size:14px}
+.end{text-align:center}
+.end .cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mut);font-size:14px}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media(max-width:820px){.hero,.split{grid-template-columns:minmax(0,1fr)}.top nav{display:none}.hero{padding-top:20px}section{padding:54px 0}}
+</style></head>
+<body>
+<header>
+  <div class="w top">
+    <a class="brand" href="#top"><svg width="44" height="44" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#12505e"/><circle cx="380" cy="138" r="40" fill="#e9a23b"/><path d="M256 112L84 392h344z" fill="#f3dfb6"/><path d="M256 112L176 392h160z" fill="#e8cf9c"/><path d="M256 250c-18-22-56-10-48 20 6 22 48 50 48 50s42-28 48-50c8-30-30-42-48-20z" fill="#e76f51"/><path d="M60 392h392" stroke="#f3dfb6" stroke-width="22" stroke-linecap="round"/></svg>
+ميزان</a>
+    <nav><a href="#features">المزايا</a><a href="#fair">كيف يعدل</a><a href="#masarif">المصارف</a><a href="#voice">الأوامر الصوتية</a></nav>
+  </div>
+  <div class="w hero" id="top">
+    <div>
+      <h1>كل خيمة تأخذ نصيبها، بميزان واضح.</h1>
+      <p>ميزان يرشّح لك من يستحق الدفعة القادمة حسب عدد أفراد الأسرة وقيمة ما استلمته فعلًا، ويوزّع على المصارف بالنسب التي تحددها، ويضبط المخزن، ويفهم أوامرك بالصوت.</p>
+      <div class="cta"><a class="btn a" href="https://claude.ai/artifact/QrmdTFZPebrH45UEDkgiZJ">افتح التطبيق</a><a class="btn b" href="#features">تعرّف على المزايا</a></div>
+    </div>
+    <div class="phone" aria-label="لقطة من شاشة التطبيق">
+      <div class="scr">
+        <div class="sh">ميزان<i>اصرف سلة غذائية لأم أحمد</i></div>
+        <div class="sk"><div><b>٢٤٠</b>أسرة</div><div class="o"><b>٨٧٪</b>تغطية الشهر</div><div><b>١٢</b>صنف</div><div class="o"><b>٣</b>تحت حد الطلب</div></div>
+        <div class="sl"><div><span>أرملة · ٨ أفراد</span><em>٩٢</em></div><div><span>مسن · ٦ أفراد</span><em>٨٧</em></div><div><span>أيتام · ٧ أفراد</span><em>٨٤</em></div><div><span>بلا دخل · ٥ أفراد</span><em>٧٩</em></div><div><span>مرض مزمن · ٤</span><em>٧١</em></div></div>
+        <div class="sn"><span class="on">اللوحة</span><span>الأسر</span><span>اليومي</span><span>الترشيح</span><span>المخزن</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="features"><div class="w">
+  <h2>كل ما يحتاجه فريق التوزيع في تطبيق واحد</h2>
+  <p class="lead">يعمل على الهاتف دون إنترنت، وعلى المتصفح، بالعربية من أول شاشة.</p>
+  <div class="feat" id="fl"></div>
+</div></section>
+
+<section id="fair" style="background:var(--soft)"><div class="w split">
+  <div>
+    <h2>العبرة بالقيمة لكل فرد، لا بعدد المرات</h2>
+    <p class="lead">دفعة واحدة كبيرة تُحسب مثل عدة دفعات صغيرة بالمجموع نفسه. والأسرة التي أخذت أقل من نصيبها هذا الشهر تتقدم تلقائيًا.</p>
+    <div class="steps" id="steps"></div>
+  </div>
+  <div class="bars" style="background:var(--bg)">
+    <h3 style="margin:0 0 4px">مؤشر الاحتياج من ١٠٠</h3>
+    <p style="margin:0 0 8px;color:var(--mut);font-size:15px">الأوزان الافتراضية، وتُعدَّل من الإعدادات</p>
+    <div id="wbars"></div>
+  </div>
+</div></section>
+
+<section id="masarif"><div class="w split">
+  <div class="bars">
+    <h3 style="margin:0 0 8px">توزيع الميزانية على المصارف</h3>
+    <div id="cbars"></div>
+  </div>
+  <div>
+    <h2>نسب المصارف كما تحددها أنت</h2>
+    <p class="lead" style="margin-bottom:14px">لكل مصرف نسبة ثابتة لا يتجاوزها الترشيح، والباقي يذهب للفقراء والمساكين معًا حسب الأشد احتياجًا.</p>
+    <p class="lead">ونصيب العاملين عليها لا يُصرف يوميًا: يتراكم رصيدًا مع كل تسليم، وتصرفه أسبوعيًا أو شهريًا حسب أيام عمل كل شخص.</p>
+  </div>
+</div></section>
+
+<section class="voice" id="voice"><div class="w split">
+  <div>
+    <h2>قلها بصوتك، وميزان يسجلها في مكانها</h2>
+    <p style="opacity:.92;margin:0 0 20px">يفهم الأرقام المكتوبة بالحروف والمثنى، ويطابق الاسم الأقرب، ويعرض عليك بطاقة تأكيد قبل التنفيذ حتى لا يُصرف شيء بالخطأ.</p>
+  </div>
+  <div class="vq" id="vq"></div>
+</div></section>
+
+<section class="end"><div class="w">
+  <h2>ابدأ التوزيع القادم بميزان</h2>
+  <p class="lead" style="margin-inline:auto">سجّل أسرك أو استوردها من إكسل، حدّد الميزانية، واعتمد القائمة المرشحة بعد مراجعتها.</p>
+  <div class="cta"><a class="btn a" href="https://claude.ai/artifact/QrmdTFZPebrH45UEDkgiZJ">افتح التطبيق</a></div>
+  <p style="color:var(--mut);font-size:15px;margin-top:14px">نسخة أندرويد (APK) متاحة لفريقك عند الطلب.</p>
+</div></section>
+
+<footer><div class="w"><span>ميزان — توزيع عادل للمساعدات</span><span>الأرقام في لقطة الهاتف أعلاه توضيحية.</span></div></footer>
+
+<script>
+{
+const I={
+ rank:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+ day:'<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/>',
+ box:'<path d="M3 9l9-6 9 6v12H3zM8 21v-7h8v7"/>',
+ xl:'<path d="M6 2h9l5 5v15H6zM14 2v6h6M9 12l6 6M15 12l-6 6"/>',
+ mic:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',
+ lock:'<rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>'};
+const F=[['rank','ترشيح عادل وقابل للتفسير','يرتّب الأسر بمؤشر احتياج ويذكر سبب ترشيح كل اسم، وتراجع القائمة قبل اعتمادها.'],
+ ['day','تعبئة يومية سريعة','ابحث بالاسم أو الهوية وسلّم بلمسة، مع تنبيه إن استلمت الأسرة اليوم.'],
+ ['box','مخزن بالوارد والمنصرف','يُخصم كل تسليم من رصيد صنفه تلقائيًا، مع صورة لكل صنف وتنبيه عند حد الطلب.'],
+ ['xl','إكسل استيرادًا وتصديرًا','استورد كشوف الأسر والتوزيع، وصدّر تقارير جاهزة وكشوف بعمود للتوقيع.'],
+ ['mic','أوامر بالنص أو الصوت','«ادخل خمسين خيمة للمخزن» أو «اصرف سلة لأم أحمد» وتُسجَّل في مكانها.'],
+ ['lock','يمنع الازدواج','رقم الهوية لا يتكرر، والاستيراد يحدّث الأسر الموجودة بدل إضافتها مرة ثانية.']];
+document.getElementById('fl').innerHTML=F.map(([i,h,p])=>`<div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[i]}</svg><h3>${h}</h3><p>${p}</p></div>`).join('');
+const S=[['حجم الأسرة','مع وزن إضافي للأطفال وكبار السن.'],['الهشاشة والدخل','أرملة، إعاقة، مرض مزمن، أيتام، ودخل الفرد.'],['ما استُلم هذا الشهر','بالقيمة لكل فرد مقارنة بمتوسط الجميع.'],['أنت تعتمد','القائمة ترشيح، والقرار الأخير لفريقك.']];
+document.getElementById('steps').innerHTML=S.map(([h,p],i)=>`<div class="st"><b>${'١٢٣٤'[i]}</b><div><h3>${h}</h3><p>${p}</p></div></div>`).join('');
+const W=[['حجم الأسرة',30],['الهشاشة',30],['ضعف الدخل',20],['مدة الانتظار',20]];
+document.getElementById('wbars').innerHTML=W.map(([l,v])=>`<div class="bar"><span>${l}</span><i style="width:${v/30*100}%"></i><em>${v}</em></div>`).join('');
+const C=[['الفقراء والمساكين',85,1],['العاملين عليها',5],['ابن السبيل',5],['السائلين',5]];
+document.getElementById('cbars').innerHTML=C.map(([l,v,o])=>`<div class="bar"><span>${l}</span><i class="${o?'':'o'}" style="width:${Math.max(4,v)}%"></i><em>${v}٪</em></div>`).join('');
+const V=[['اصرف شادر لمحمد علي','صرف ١ شادر · تأكيد'],['ادخل خمسين خيمة للمخزن','وارد ٥٠ خيمة · تأكيد'],['اعطي سلتين غذائية لفاطمة','صرف ٢ سلة · تأكيد'],['كم رصيد الخيام','الرصيد الحالي فورًا']];
+document.getElementById('vq').innerHTML=V.map(([q,a])=>`<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">${I.mic}</svg><span>«${q}»<small>${a}</small></span></div>`).join('');
+}
+</script>
+</body>
+</html>
