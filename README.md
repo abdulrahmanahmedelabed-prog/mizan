@@ -49,3 +49,24 @@ keyPassword=...
 ## التطوير
 
 افتح `www/index.html` مباشرة في المتصفح للتجربة. بعد أي تعديل: `npx cap copy android` ثم ابنِ من جديد، وزد `versionCode` في `android/app/build.gradle` قبل كل إصدار.
+
+## البناء التلقائي (GitHub Actions)
+
+مع كل تعديل على `main` يُبنى APK تجريبي تلقائيًا، وتجده في تبويب **Actions** ← آخر تشغيل ← **Artifacts** ← `mizan-android`.
+
+لبناء النسخة الموقّعة وملف المتجر AAB تلقائيًا، أضف هذه الأسرار من **Settings ← Secrets and variables ← Actions**:
+
+| الاسم | القيمة |
+|---|---|
+| `KEYSTORE_BASE64` | ملف المفتاح بترميز base64 |
+| `KEYSTORE_PASSWORD` | كلمة سر المخزن |
+| `KEY_ALIAS` | `mizan` |
+| `KEY_PASSWORD` | كلمة سر المفتاح |
+
+## الموقع (GitHub Pages)
+
+فعّله مرة واحدة من **Settings ← Pages ← Source: GitHub Actions**. بعدها يُنشر تلقائيًا:
+
+- الصفحة الرئيسية: `https://abdulrahmanahmedelabed-prog.github.io/mizan/`
+- سياسة الخصوصية (لرابط Google Play): `…/mizan/privacy/`
+- التطبيق على الويب: `…/mizan/app/`
