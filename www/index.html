@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ميزان</title>
+<title>جذور السلام</title>
 <meta name="claude:search" content="تطبيق جوال عربي لإدارة توزيع المساعدات الإغاثية بعدالة: سجل الأسر، تعبئة يومية للتسليمات، مخزن بالوارد والمنصرف والأرصدة، طلبات توريد من التجار وتقارير للجهات الداعمة، استيراد وتصدير إكسل، تسجيل المساعدات، ترشيح المستفيدين حسب عدد الأفراد وقيمة ما استلموه ومعايير الهشاشة، مع لوحة معلومات وتقارير وتصدير. يشبه أنظمة إدارة المستفيدين لدى الجمعيات الخيرية.">
 <script src="xlsx.full.min.js"></script>
 <script>window.XLSX||document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"><\/script>')</script>
@@ -88,7 +88,7 @@ dialog::backdrop{background:#0008}
 <body>
 <header><div class="in"><div style="display:flex;gap:10px;align-items:center"><svg width="36" height="36" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#12505e"/><circle cx="380" cy="138" r="40" fill="#e9a23b"/><path d="M256 112L84 392h344z" fill="#f3dfb6"/><path d="M256 112L176 392h160z" fill="#e8cf9c"/><path d="M256 250c-18-22-56-10-48 20 6 22 48 50 48 50s42-28 48-50c8-30-30-42-48-20z" fill="#e76f51"/><path d="M60 392h392" stroke="#f3dfb6" stroke-width="22" stroke-linecap="round"/></svg>
 
-<div><h1>ميزان</h1><div class="sync" id="sync">جارٍ التحميل…</div></div></div><button class="btn acc" id="quickAdd">+ أسرة</button></div>
+<div><h1>جذور السلام</h1><div class="sync" id="sync">جارٍ التحميل…</div></div></div><button class="btn acc" id="quickAdd">+ أسرة</button></div>
 <form class="cmd" id="cmdForm"><input id="cmdIn" placeholder="اكتب أو تكلم: وزع عشر دجاجات على عشر أسر" aria-label="أمر ذكي" autocomplete="off"><button type="button" class="mic" id="micBtn" aria-label="إدخال صوتي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button></form></header>
 
 <main>
@@ -262,7 +262,7 @@ dialog::backdrop{background:#0008}
     <div id="pctBar" class="note"></div>
     <div class="acts"><button class="btn" id="saveCfg">حفظ المعايير</button><button class="btn ghost" id="resetCfg">الافتراضي</button></div>
   </div>
-  <div class="card"><h3>كيف يرشّح ميزان بعدل؟</h3>
+  <div class="card"><h3>كيف يرشّح جذور السلام بعدل؟</h3>
     <p><b>سجل النصيب العادل:</b> كل ما يُوزَّع منذ بداية الدورة يُحوَّل لقيمته بالعملة (دجاجة ٢٥، شادر ١٠٠…) ويُقسم نظريًا على كل الأسر بحسب حجمها: الفرد = ١، الطفل وكبير السن +٠٫٥، ويرتفع الوزن حتى ٣٠٪ للهشاشة وانعدام الدخل. الأسرة تُحسب حصتها فقط من التوزيعات التي جرت بعد تاريخ تسجيلها. الفرق بين النصيب العادل وما استلمته الأسرة فعلًا هو <b>المستحق لها</b>، والترشيح يبدأ دائمًا بالأكثر استحقاقًا.</p>
     <p class="note">مثال: أسرة من ٢ وأسرة من ١٠ أخذت كل منهما دجاجة (٢٥). مجموع ٥٠ نصيب الأولى منه ٨٫٣ والثانية ٤١٫٧، فالثانية مستحق لها ١٦٫٧ وتتقدم للشادر القادم.</p></div>
   <div class="card"><h3>مؤشر الاحتياج (للمفاضلة عند التساوي)</h3>
