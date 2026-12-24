@@ -6,6 +6,9 @@ on:
     paths: ['www/**', 'android/**', 'package*.json', 'capacitor.config.json', '.github/workflows/android.yml']
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -75,3 +78,15 @@ jobs:
           name: mizan-android
           path: out/
           retention-days: 30
+
+      - name: Publish APK download
+        if: env.HAS_KEY == 'true' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp out/mizan-release.apk out/jothour-al-salam.apk
+          if gh release view latest >/dev/null 2>&1; then
+            gh release upload latest out/jothour-al-salam.apk --clobber
+          else
+            gh release create latest out/jothour-al-salam.apk --latest --title "جذور السلام — أحدث نسخة" --notes "ملف التثبيت لأجهزة أندرويد."
+          fi
